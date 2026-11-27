@@ -150,6 +150,6 @@ function orderProduct(productName) {
   const msg = encodeURIComponent(
     `¡Hola! Me interesa el licor ENIGMA: *${productName}*.\n¿Pueden darme más información y precios? 🥃`
   );
-  window.open(`https://wa.me/573205775112?text=${msg}`, '_blank');
+  window.open(`https://wa.me/573135248508?text=${msg}`, '_blank');
 }
 
