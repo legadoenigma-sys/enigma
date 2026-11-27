@@ -27,7 +27,7 @@
       ]
     },
     prices: {
-      msg: '💰 <strong>Precios ENIGMA:</strong><br><br><u>Botella recuperada:</u><br>210ml → $25.000 · 375ml → $35.000 · 750ml → $65.000<br><br><u>Edición especial ENIGMA:</u><br>210ml → $30.000 · 375ml → $40.000 · 750ml → $70.000<br><br>☕ Café artesanal (libra molida) → $35.000',
+      msg: '💰 <strong>Precios ENIGMA:</strong><br><br><u>Botella recuperada:</u><br>210ml → $25.000 · 375ml → $35.000 · 750ml → $65.000<br><br><u>Edición especial ENIGMA:</u><br>210ml → $30.000 · 375ml → $40.000 · 750ml → $70.000<br><br>☕ Café artesanal (libra molida) → $40.000',
       opts: [
         { label: 'Hacer pedido', key: 'order'   },
         { label: 'Ver sabores',  key: 'catalog' },
