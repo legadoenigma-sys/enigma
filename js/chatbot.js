@@ -10,7 +10,7 @@
 
 (function () {
 
-  const WA_NUMBER = '573205775112';
+  const WA_NUMBER = '573135248508';
   const WA_BASE   = `https://wa.me/${WA_NUMBER}`;
 
   /* ------------------------------------------
@@ -223,7 +223,7 @@
 
 (function () {
 
-  const WA_NUMBER = '573205775112';
+  const WA_NUMBER = '573135248508';
   const WA_BASE   = `https://wa.me/${WA_NUMBER}`;
 
   /* ------------------------------------------
